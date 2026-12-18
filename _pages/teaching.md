@@ -12,7 +12,8 @@ nav_order: 4
 ---
 
 ### Courses
-9 courses taught - average course evaluation: 1.4
+9 courses taught - average course evaluation: 1.4 <br>
+Recipient of the [**2026 CDSS Teaching Award**](https://www.uni-mannheim.de/gess/programs/cdss/student-information/cdss-awards/) at the University of Mannheim.
 
 - **Causal Inference in Comparative Politics**  
  Undergraduate seminar <br>
